@@ -1,0 +1,46 @@
+name: Native ML-DSA sign verify negative test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/native-qualification.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run real ML-DSA-65 using OpenSSL in isolated container
+        run: |
+          docker pull alpine:3.23
+          docker image inspect alpine:3.23 --format '{{json .RepoDigests}}' > upstream-image.json
+          docker run --rm alpine:3.23 sh -ec '
+            apk add --no-cache openssl >/dev/null
+            openssl version
+            d=$(mktemp -d); cd "$d"
+            printf "specialist synthetic interoperability fixture" > message
+            openssl genpkey -algorithm ML-DSA-65 -out private.pem
+            openssl pkey -in private.pem -pubout -out public.pem
+            openssl pkeyutl -sign -inkey private.pem -in message -out signature
+            openssl pkeyutl -verify -pubin -inkey public.pem -in message -sigfile signature
+            printf "different message" > changed
+            if openssl pkeyutl -verify -pubin -inkey public.pem -in changed -sigfile signature; then exit 1; fi
+            printf "ML-DSA-65 positive and changed-message negative test passed; signature bytes: "
+            wc -c < signature
+          ' > native-receipt.txt 2>&1
+          cat native-receipt.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-qualification-receipt
+          path: |
+            native-receipt.*
+            upstream-download.sha256
+            upstream-image.json
