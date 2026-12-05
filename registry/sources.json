@@ -1,0 +1,78 @@
+{
+  "schema": "specialist.source-registry.v1",
+  "stream": "APPLIED-CRYPTOGRAPHY",
+  "as_of": "2026-12-05",
+  "sources": [
+    {
+      "name": "liboqs",
+      "url": "https://github.com/open-quantum-safe/liboqs",
+      "kind": "upstream",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "ML-DSA native",
+      "url": "https://github.com/pq-code-package/mldsa-native",
+      "kind": "upstream",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "Lean",
+      "url": "https://github.com/leanprover/lean4",
+      "kind": "formal methods",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "NIST PQC",
+      "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography",
+      "kind": "standard",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "SHRINCS",
+      "url": "https://github.com/SHRINCS/shrincs-bip",
+      "kind": "research source",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "Blockstream challenge",
+      "url": "https://blog.blockstream.com/shrincspl-us-challenge",
+      "kind": "challenge; rules recheck",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    }
+  ],
+  "commercial": {
+    "buyer": "Cryptography vendors, protocol R&D, ZK teams and research funders",
+    "offer_hypothesis": "Bounded cryptographic interoperability and benchmark engineering, formal verification projects and funded research.",
+    "status": "unqualified",
+    "collected_usd": null
+  },
+  "workstreams": [
+    {
+      "id": "W01",
+      "objective": "Pin licensed implementations, published vectors and parameter sets; run negative tests and interop.",
+      "status": "proposed_not_dispatched"
+    },
+    {
+      "id": "W02",
+      "objective": "Record hardware, compiler flags, exact revision, sample distributions and resource costs; independently reproduce.",
+      "status": "proposed_not_dispatched"
+    },
+    {
+      "id": "W03",
+      "objective": "Use Lean checker for a bounded proof; pursue funded work based on verified result, not speculative breakthrough.",
+      "status": "proposed_not_dispatched"
+    }
+  ]
+}

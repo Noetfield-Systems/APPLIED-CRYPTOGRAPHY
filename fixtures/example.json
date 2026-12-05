@@ -1,0 +1,14 @@
+{
+  "revision": "synthetic-revision",
+  "platform": "synthetic-platform",
+  "algorithm": "ML-DSA-65",
+  "samples_ns": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "vectors_passed": 2,
+  "vectors_total": 2
+}
