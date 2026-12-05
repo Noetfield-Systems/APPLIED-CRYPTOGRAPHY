@@ -1,0 +1,40 @@
+{
+  "schema": "specialist.benchmark.v2",
+  "as_of": "2026-12-05",
+  "references": [
+    {
+      "name": "liboqs",
+      "url": "https://github.com/open-quantum-safe/liboqs",
+      "capability": "PQC KAT and speed tools",
+      "measured_parity": null
+    },
+    {
+      "name": "Wycheproof",
+      "url": "https://github.com/C2SP/wycheproof",
+      "capability": "Known edge-case and negative vectors",
+      "measured_parity": null
+    },
+    {
+      "name": "CCTV",
+      "url": "https://github.com/C2SP/CCTV",
+      "capability": "Reusable reference vectors",
+      "measured_parity": null
+    },
+    {
+      "name": "Lean",
+      "url": "https://github.com/leanprover/lean4",
+      "capability": "Machine checked proofs",
+      "measured_parity": null
+    },
+    {
+      "name": "NIST PQC",
+      "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography",
+      "capability": "Algorithm standards",
+      "measured_parity": null
+    }
+  ],
+  "acceptance_metrics": "Vector coverage, incorrect accept/reject, missing cases, p50/p95 by operation under matched platform/build flags, known limitations; do not conflate proof and measurements.",
+  "icp": "Cryptography library maintainers, ZK infrastructure teams, fintech security engineers with implementation interoperability requirements, and funded research programs.",
+  "offer_hypothesis": "Scoped standards/vector conformance and comparative performance engineering; quote on exact algorithm, platform and acceptance. No claim of certification or side-channel resistance.",
+  "upstream_acceptance": "not_run"
+}
