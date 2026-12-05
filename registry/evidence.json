@@ -1,0 +1,14 @@
+{
+  "schema": "specialist.evidence.v2",
+  "as_of": "2026-12-05",
+  "native": {
+    "title": "Native ML-DSA-65 qualification",
+    "scope": "Generated and verified a real post-quantum signature using OpenSSL; changed message rejected.",
+    "source_sha": "8ac551bfda956f44b6a966381f830913926f9c45",
+    "run_id": "47510865946",
+    "run_url": "https://github.com/Noetfield-Systems/APPLIED-CRYPTOGRAPHY/actions/runs/47510865946",
+    "conclusion": "success",
+    "production_qualified": false
+  },
+  "limitations": "Bounded local qualification; competitor parity, public deployment, customer acceptance and revenue not established."
+}
