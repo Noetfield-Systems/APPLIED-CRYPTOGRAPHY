@@ -1,0 +1,52 @@
+{
+  "schema": "specialist.opportunity-registry.v1",
+  "stream": "APPLIED-CRYPTOGRAPHY",
+  "as_of": "2026-12-05",
+  "records": [
+    {
+      "id": "btc-shrincs",
+      "name": "SHRINCS challenge",
+      "source_url": "https://blog.blockstream.com/shrincspl-us-challenge",
+      "type": "research_challenge",
+      "status": "rules_unverified",
+      "next_action": "Read exact rules and reproduce Lean checker",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "btc-galaxy",
+      "name": "Galaxy quantum readiness",
+      "source_url": "https://www.galaxy.com/newsroom/galaxy-launches-bitcoin-quantum-readiness-initiative",
+      "type": "grant",
+      "status": "aggregate_5m_intake_unconfirmed",
+      "next_action": "Propose verifiable crypto benchmark",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "eth-esp",
+      "name": "Ethereum Foundation ESP",
+      "source_url": "https://esp.ethereum.foundation/",
+      "type": "grant",
+      "status": "window_unconfirmed",
+      "next_action": "Propose reusable formal verification public good",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "pqc-nist",
+      "name": "NIST PQC migration",
+      "source_url": "https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/",
+      "type": "research",
+      "status": "guidance_not_buyer",
+      "next_action": "Align test vectors and interoperability",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    }
+  ],
+  "notes": "Dated research records, not independently refreshed job/award availability; no inferred customer, revenue or grant award."
+}
