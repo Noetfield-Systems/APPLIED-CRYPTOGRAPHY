@@ -1,0 +1,31 @@
+{
+  "revision": "synthetic-lib",
+  "vector_revision": "synthetic-vectors",
+  "algorithm": "ML-DSA-65",
+  "platform": "synthetic",
+  "operation": "verify",
+  "vectors": [
+    {
+      "id": "good",
+      "expected": "accept"
+    },
+    {
+      "id": "bad",
+      "expected": "reject"
+    },
+    {
+      "id": "missing",
+      "expected": "reject"
+    }
+  ],
+  "observed": [
+    {
+      "id": "good",
+      "actual": "accept"
+    },
+    {
+      "id": "bad",
+      "actual": "accept"
+    }
+  ]
+}
